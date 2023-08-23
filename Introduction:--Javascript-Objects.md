@@ -47,3 +47,14 @@ digitalClock.appendChild(myNode);
 ```
 
 This will have added the new element to the DOM. Use Chrome Developer tools to inspect the element and it will reveal an empty `<div>`.
+
+![Console View](https://mustbebuilt.co.uk/SHU/git-image-store/javascript-objects-json-lab/console-view1.png)
+
+You could now use innerHTML to add some content to it eg:
+
+```javascript
+myNode.innerHTML = "Welcome";
+```
+However, we will be using this new node to add in a digital clock.
+
+
