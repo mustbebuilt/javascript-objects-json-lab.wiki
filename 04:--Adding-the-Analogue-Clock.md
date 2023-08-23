@@ -1,4 +1,4 @@
-Add the following HTML to the file to add a clock face and hands.  Place this where prompted inside the div#contentLeft where the comment appears.
+Add the following HTML to the file to add a clock face and hands.  Place this where prompted inside the `div#contentLeft` where the comment appears.
 
 ```HTML
 <div id="clockFace">
