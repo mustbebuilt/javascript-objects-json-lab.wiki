@@ -1,4 +1,4 @@
-# Tutorial: Creating Digital and Analogue Clocks with JavaScript
+##  Tutorial: Creating Digital and Analogue Clocks with JavaScript
 
 In this first part of the tutorial, you will learn how to create both a digital and analogue clock using HTML, CSS, and JavaScript. We'll start by setting up the basic HTML structure and attaching the JavaScript code using an Immediately Invoked Function Expression (IIFE).
 
