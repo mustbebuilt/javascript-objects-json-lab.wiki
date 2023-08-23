@@ -23,7 +23,12 @@ Inline styles can be added directly to HTML elements using the Javascript style 
 hrHand.style.backgroundColor = '#0f0';
 ```
 
-We can use CSS3 transformations to manipulate the HTML above to rotate the clock hands as appropriate.  The CSS property transform takes a value in degrees.
+We can use CSS3 transformations to manipulate the HTML above to rotate the clock hands as appropriate.  The CSS property transform takes a value in degrees as folllows:
+
+```HTML
+<div id="secondHand" style="transform: rotate(12deg);"></div>
+```
+Our logic will need to calculate what degree value to apply to this inline style.
 
 We can acquire the hours, minutes and seconds from the date object using its methods of `getHours()`, `getMinutes()` and `getSeconds()`;
 
