@@ -96,6 +96,8 @@ The JSON format is massively popular way of moving data between applications.
 
 JSON differs from Javascript Objects in that 'names' in the `name:value` pair should be in double quotes. Also, unlike Javascript Objects, JSON values cannot be functions, so they cannot have methods.
 
+## Setting up the HTML Page and JS file
+
 In this next section of the tutorial, we'll will see show how to use the `fetch` API to load data from a JSON file and populate it into an HTML table.  Open the file _staffList.html_.  Notice there is the shell of a table but it lacks rows.
 
 ```HTML
