@@ -1,4 +1,4 @@
-In this next section of the tutorial, we'll will see show how to use the `fetch` API to load data from a JSON file and populate it into an HTML table.  Open the file \staffList.html\.  Notice there is the shell of a table but it lacks rows.
+In this next section of the tutorial, we'll will see show how to use the `fetch` API to load data from a JSON file and populate it into an HTML table.  Open the file /staffList.html/.  Notice there is the shell of a table but it lacks rows.
 
 ```HTML
 <table>
@@ -11,7 +11,7 @@ In this next section of the tutorial, we'll will see show how to use the `fetch`
    <tbody id="staffTable"></tbody>
 </table>
 ```
-Create a js file of \js/staff.js\ to hold the logic.  Use an IIFE (Immediately Invoked Function Expression), enclosing the entire code as follows:
+Create a js file of /js/staff.js/ to hold the logic.  Use an IIFE (Immediately Invoked Function Expression), enclosing the entire code as follows:
 
 ```javascript
 (() => {
