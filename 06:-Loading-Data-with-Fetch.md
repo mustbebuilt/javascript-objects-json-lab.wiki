@@ -60,6 +60,8 @@ The `fetch` API handles both network errors and HTTP errors (e.g., 404 Not Found
 
 Applying the above to load the data we use the `fetch` function to send a GET request to the specified URL, `"data/staff.json"`. The `.then` method is used to handle the response. We pass a callback function to `response.json()`, which asynchronously parses the response body as JSON and returns a promise containing the parsed JSON data.
 
+The `.json()` method works directly on the response object returned by the fetch call. This method is a built-in part of the Fetch API and is designed specifically to simplify the process of extracting JSON data from the response. (It automatically performs the necessary JSON parsing, which is why you don't need to use `JSON.parse()`).
+
 ```javascript
 fetch("data/staff.json")
   .then((response) => response.json())
@@ -126,7 +128,37 @@ If any errors occur during the fetching or parsing of the JSON data, the `.catch
 
 There is plenty more you can do with `fetch` including sending data but this gives you a taste of what it can be used for.
 
-## Note on Sending Data
+## Notes on JSON.parse and JSON.stringify
+
+Although not needed for the above example it is useful to be aware of `JSON.parse()` and `JSON.stringify`.
+
+`JSON.parse()` and `JSON.stringify()` are methods provided by JavaScript's built-in `JSON` object for handling JSON (JavaScript Object Notation) data. 
+
+### JSON.parse()
+The `JSON.parse()` method is used to parse a JSON string and convert it into a JavaScript object. It takes a JSON-formatted string as its argument and returns a JavaScript object that corresponds to the data represented in the JSON string.
+
+```javascript
+const jsonString = '{"name": "John", "age": 30}';
+const parsedData = JSON.parse(jsonString);
+
+console.log(parsedData.name); // Outputs: John
+console.log(parsedData.age);  // Outputs: 30
+```
+
+In this example, `JSON.parse()` takes the `jsonString` and converts it into a JavaScript object, allowing you to access its properties using dot notation.
+
+### JSON.stringify()
+
+The `JSON.stringify()` method is used to convert a JavaScript object or value into a JSON string. This is particularly useful when you want to send data to a server or store data in a file, as JSON is a widely supported data format.
+
+```javascript
+const data = { name: "Alice", age: 25 };
+const jsonString = JSON.stringify(data);
+
+console.log(jsonString); // Outputs: {"name":"Alice","age":25}
+```
+
+In this example, the `data` object is converted into a JSON string using `JSON.stringify()`, making it suitable for transmission or storage.
 
 If you need to send data to the server, you can include it in the `options` object. For example, when sending data with a POST request:
 
