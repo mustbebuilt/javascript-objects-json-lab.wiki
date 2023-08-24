@@ -100,7 +100,7 @@ data.forEach((item) => {
 
 ## Populating Cells with Data
 
-We set the `textContent` property of `nameCell` to display the concatenated full name using template literals `(`${item.first_name} ${item.last_name}`)`. We set the `textContent` property of `emailCell` to display the email.
+We set the `textContent` property of `nameCell` to display the concatenated full name using template literals ``(`${item.first_name} ${item.last_name}`)``. We set the `textContent` property of `emailCell` to display the email.
 
 ```javascript
 nameCell.textContent = `${item.first_name} " + ${item.last_name}`;
@@ -126,9 +126,15 @@ If any errors occur during the fetching or parsing of the JSON data, the `.catch
 });
 ```
 
-There is plenty more you can do with `fetch` including sending data but this gives you a taste of what it can be used for.
+## Notes on Testing
+
+When using the Fetch API you are using a Javascript feature known as XHR (XMLHttpRequest).  These calls can be seen in the Browser console's network tab.  However, you when using the Fetch API to make network requests from a web page, you will encounter issues when testing your page locally using the file:// protocol instead of a web server with http://. This is due to a combination of security measures and the nature of how web browsers handle certain functionalities.
+
+To overcome these issues and ensure accurate testing of your Fetch API code, it's recommended to run your test page on a local web server. You can use tools like live server in Visual Studio Code to serve your test page over http://localhost. This approach ensures that your page's origin is considered as _http://localhost_ or a similar domain, which aligns better with how the Fetch API works in real-world scenarios.
 
 ## Notes on JSON.parse and JSON.stringify
+
+There is plenty more you can do with `fetch` including sending data but this gives you a taste of what it can be used for.
 
 Although not needed for the above example it is useful to be aware of `JSON.parse()` and `JSON.stringify`.
 
