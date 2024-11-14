@@ -41,7 +41,7 @@ var bobDetails = {
    name : 'Bob',
    age : 21,
    getInfo : function(){
-   return this.name + " " this.age;
+   return this.name + " " + this.age;
    }
 }
 console.info(bobDetails.getInfo);
