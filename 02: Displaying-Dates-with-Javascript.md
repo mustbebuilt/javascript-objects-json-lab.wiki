@@ -32,10 +32,15 @@ To display the time rather than the date change `toDateString` to `toTimeString`
 
 ```
 // show only hours, minutes and seconds
-myNode.innerHTML = myDate.toLocaleTimeString([], { hour: "2-digit", minute: "2-digit", second: "2-digit" });
+myNode.innerHTML = myDate.toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit", second: "2-digit" });
 ```
 
-The second argument, `{ timeStyle: "medium" }`, specifies the formatting options. The "medium" style displays the time in a more human-readable format, including hours, minutes, and seconds.
+Alternatively, you could use `{ timeStyle: "medium" }` to specifiy the formatting options. The "medium" style displays the time in the same format, including hours, minutes, and seconds.
 
-See [MDN_web_docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/toLocaleTimeString) for more details.
+```
+// show only hours, minutes and seconds
+myNode.innerHTML = myDate.toLocaleTimeString("en-GB", { timeStyle: "medium" });
+```
+
+See [MDN_web_docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/toLocaleTimeString) for more options for displaying time.
 

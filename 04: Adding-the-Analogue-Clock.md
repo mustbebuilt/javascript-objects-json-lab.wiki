@@ -17,6 +17,9 @@ Assign the DOM elements that make up the clock to `const` values:
   const hrHand = document.getElementById("hrHand");
 ```
 
+> [!TIP]
+> Add the above to the other `const` declarations to keep your code clean.
+
 Inline styles can be added directly to HTML elements using the Javascript style property for example:
 
 ```javascript
@@ -48,20 +51,18 @@ To apply this rotation to the `div#secondHand` we would use:
 ```javascript
 secondHand.style.transform = `rotate(${rotSeconds}deg)`;
 ``` 
-Create a function `updateClockHands` to hold this new logic.  Call this new function from within the existing updateTime() function passing the `myDate` object to it ie:
+
+Extend the `updateTime` function to hold this new logic.
 
 ```javascript
-  const updateClockHands = (myDate) => {
-    const seconds = myDate.getSeconds();
-    const rotSeconds = seconds * 6 - 90;
-    secondHand.style.transform = `rotate(${rotSeconds}deg)`;
-  };
-
   const updateTime = () => {
     console.info("tick tock");
     const myDate = new Date();
-    myNode.innerHTML = myDate.toLocaleTimeString([], { hour: "2-digit", minute: "2-digit", second: "2-digit" });
-    updateClockHands(myDate);
+    myNode.innerHTML = myDate.toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit", second: "2-digit" });
+    // analogue clock
+    const seconds = myDate.getSeconds();
+    const rotSeconds = seconds * 6 - 90;
+    secondHand.style.transform = `rotate(${rotSeconds}deg)`;
   };
 ```
 

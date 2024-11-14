@@ -54,7 +54,7 @@ Move the code creating and writing the time into the `updateTime()` as follows:
 const updateTime = () => {
     console.info("tick tock");
     const myDate = new Date();
-    myNode.innerHTML = myDate.toLocaleTimeString([], { hour: "2-digit", minute: "2-digit", second: "2-digit" });
+    myNode.innerHTML = myDate.toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit", second: "2-digit" });
     
 };
 setInterval(updateTime, 1000);
@@ -67,7 +67,7 @@ When tested you will notice a one second display.  This is because the `setInter
 const updateTime = () => {
     console.info("tick tock");
     const myDate = new Date();
-    myNode.innerHTML = myDate.toLocaleTimeString([], { hour: "2-digit", minute: "2-digit", second: "2-digit" });
+    myNode.innerHTML = myDate.toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit", second: "2-digit" });
     
 };
 setInterval(updateTime, 1000);

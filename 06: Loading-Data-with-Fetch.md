@@ -103,7 +103,7 @@ data.forEach((item) => {
 We set the `textContent` property of `nameCell` to display the concatenated full name using template literals ``(`${item.first_name} ${item.last_name}`)``. We set the `textContent` property of `emailCell` to display the email.
 
 ```javascript
-nameCell.textContent = `${item.first_name} " + ${item.last_name}`;
+nameCell.textContent = `${item.first_name}  ${item.last_name}`;
 emailCell.textContent = item.email;
 ```
 ## Appending Cells to Row and Row to Table
