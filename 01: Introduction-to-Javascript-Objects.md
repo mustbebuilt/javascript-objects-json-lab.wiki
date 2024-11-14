@@ -28,7 +28,7 @@ Save and test the file.  The console message should appear in your browser's dev
 
 As well editing existing elements in the DOM, we can use Javascript to add completely new elements.
 
-To create a new DOM element use document.createElement(). This takes a parameter that is the HTML element you wish to add. With this method it is useful to store the result in a variable. As such we'll declare a variable with the var keyword as follows:
+To create a new DOM element use document.createElement(). This takes a parameter that is the HTML element you wish to add. With this method it is useful to store the result for easy reference. As such we'll declare a constant with the const keyword as follows:
 
 ```javascript
 const myNode = document.createElement("div");
